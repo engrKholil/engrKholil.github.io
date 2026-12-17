@@ -1,32 +1,29 @@
-# Md. Ibrahim Kholil — Engineering Portfolio
+# Md. Ibrahim Kholil — Premium Engineering Portfolio
 
-A responsive, static personal portfolio website built from the supplied CV.
+A responsive static portfolio website for Md. Ibrahim Kholil, based on the supplied portfolio ZIP and CV content.
 
-## Files
-- `index.html` — website content
-- `style.css` — layout and responsive styling
-- `script.js` — navigation, project filters, detail modal, contact email action
-- `assets/portrait.jpg` — portrait cropped from the supplied CV
-- `assets/Md_Ibrahim_Kholil_CV.pdf` — original CV used by the download button
+## Included
+- `index.html` — semantic website content and metadata
+- `style.css` — responsive styling and premium visual refinements
+- `script.js` — mobile navigation, project filtering, project detail dialog, email preparation, and progressive reveal effects
+- `assets/portrait.jpg` — supplied portrait
+- `assets/Md_Ibrahim_Kholil_CV.pdf` — supplied CV
 
-## Preview locally
-Open `index.html` in a modern browser. No build tools or dependencies are required.
+## Preview
+Open `index.html` in a modern browser. No build process or package installation is required. An internet connection is needed for the hosted Google Fonts.
 
-## Publish free with GitHub Pages
-1. Sign in to GitHub and create a **public** repository named `YOUR-GITHUB-USERNAME.github.io`.
-2. Upload all files and folders in this package. Make sure `index.html` is in the repository root.
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then Save.
-6. Wait for the deployment and open `https://YOUR-GITHUB-USERNAME.github.io`.
+## Publish with GitHub Pages
+1. Create or open a GitHub repository for the site.
+2. Upload the contents of this folder so `index.html` is at the repository root.
+3. In **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/(root)`, and save.
+4. Wait for deployment, then open the Pages URL shown by GitHub.
 
-GitHub Pages may take several minutes to publish. The website will be public, including the CV PDF and any contact details shown on it.
+## Important before publishing
+- Review the CV PDF and decide whether its contact details and referee information should be publicly accessible.
+- Verify all dates, publication metadata, and external profile links.
+- Replace any profile details or links that have changed.
+- Add approved project photographs or figures if desired. Current project cover visuals are CSS illustrations, not photographs of completed sites.
+- The contact form uses `mailto:`. It opens the visitor's email application with a prefilled message; it does not send or store messages on the website. A hosted form service is needed for direct web submissions.
 
-## Contact form note
-GitHub Pages hosts static files and does not run a server-side form handler. The included form uses `mailto:` to open the visitor's email application with a prefilled message; it does not send or store submissions on the website. For a true web form, connect a form service (for example Formspree) and replace the current JavaScript handler with its endpoint.
-
-## Before publishing
-- Review the CV and decide whether you want your phone number/referee details publicly accessible. The downloadable CV is the original supplied PDF.
-- Confirm that the publication metadata and dates are current.
-- Add project photographs or approved screenshots if you have permission to publish them. The current project visuals are custom CSS illustrations, not photographs of actual project sites.
-- Replace the GitHub username placeholder in the publishing URL with your own username.
+## Privacy
+GitHub Pages websites are public. The included CV PDF is publicly downloadable when the site is published.

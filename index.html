@@ -5,25 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfolio of Md. Ibrahim Kholil — Civil and Structural Engineer, researcher, and finite element analyst.">
   <meta name="theme-color" content="#10243d">
+  <meta name="author" content="Md. Ibrahim Kholil">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Md. Ibrahim Kholil | Civil & Structural Engineer">
+  <meta property="og:description" content="Civil and structural engineering portfolio covering structural analysis, finite element modelling, research, and infrastructure projects.">
+  <meta property="og:image" content="assets/portrait.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="image" href="assets/portrait.jpg">
   <title>Md. Ibrahim Kholil | Civil & Structural Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body>\n  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#home" aria-label="Ibrahim Kholil home"><span class="brand-mark">IK</span><span>IBRAHIM KHOLIL<small>ENGINEERING PORTFOLIO</small></span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <nav id="mainNav">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false">☰</button>
+      <nav id="mainNav" aria-label="Main navigation">
         <a href="#about">About</a><a href="#experience">Experience</a><a href="#research">Research</a>
-        <a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Contact</a>
+        <a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact" class="nav-contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero" id="home">
       <div class="hero-grid container">
         <div class="hero-copy">
@@ -32,7 +40,7 @@
           <p class="hero-lead">Structural engineering, numerical simulation, and practical engineering delivery — connected through research and design.</p>
           <p class="hero-sub">M.Sc. Eng. in Civil Engineering (Structural Engineering) · KUET, Bangladesh</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="Md_Ibrahim_Kholil_CV.pdf" download>Download CV <span>↓</span></a>
+            <a class="button button-primary" href="assets/Md_Ibrahim_Kholil_CV.pdf" download>Download CV <span>↓</span></a>
             <a class="button button-outline" href="#projects">Explore projects <span>↗</span></a>
           </div>
           <div class="hero-links">
@@ -42,7 +50,7 @@
           </div>
         </div>
         <div class="hero-visual">
-          <div class="portrait-frame"><img src="portrait.jpg" alt="Portrait of Md. Ibrahim Kholil"></div>
+          <div class="portrait-frame"><img src="assets/portrait.jpg" alt="Professional portrait of Md. Ibrahim Kholil" loading="eager" fetchpriority="high"></div>
           <div class="floating-note"><span class="note-icon">⌖</span><span><b>Structural Engineering</b><small>Research · Analysis · Design</small></span></div>
           <div class="hero-vertical">ACADEMIC & PROFESSIONAL PORTFOLIO</div>
           <div class="visual-ring"></div>
