@@ -1,48 +1,55 @@
 
 # Md. Ibrahim Kholil
-### Civil & Structural Engineer | B.Sc. & M.Sc. Eng. (KUET) | Structural Analysis, FEA & Machine Learning
 
-<p align="center">
-  <img src="portrait.jpg" alt="Md. Ibrahim Kholil" width="150" style="border-radius: 50%;" />
-</p>
+### Civil & Structural Engineer | B.Sc. & M.Sc. Eng. (KUET)
 
 <p align="center">
   <a href="https://engrkholil.github.io/">
-    <strong>Visit My Professional Portfolio</strong>
+    <strong>Visit My Professional Portfolio ↗</strong>
   </a>
-  &nbsp;|&nbsp;
-  <a href="Md_Ibrahim_Kholil_CV.pdf">Download CV</a>
+</p>
+
+<p align="center">
+  <a href="https://orcid.org/0000-0002-3349-8496">ORCID</a> ·
+  <a href="https://scholar.google.com/citations?user=i3Amv1AAAAAJ">Google Scholar</a> ·
+  <a href="https://www.researchgate.net/profile/Md-Kholil-5">ResearchGate</a> ·
+  <a href="https://github.com/engrKholil">GitHub</a>
 </p>
 
 ---
 
 ## About Me
 
-I am a Civil and Structural Engineer with both B.Sc. and M.Sc. degrees in Civil Engineering from **Khulna University of Engineering & Technology (KUET), Bangladesh**.
+I am a Civil and Structural Engineer with B.Sc. and M.Sc. degrees in Civil Engineering from **Khulna University of Engineering & Technology (KUET), Bangladesh**.
 
-My academic and research interests focus on structural engineering, finite element analysis, steel connections, seismic and fire performance, reinforced concrete strengthening, and data-driven engineering.
+My academic and research interests include structural connections, seismic and fire engineering, finite element analysis, reinforced concrete strengthening, computational modelling, machine learning and explainable artificial intelligence.
 
-I work with computational modelling and numerical simulation, combining finite element analysis with machine learning to investigate structural behaviour and develop predictive engineering solutions.
+My work combines engineering knowledge, numerical simulation and data-driven methods to investigate structural behaviour and develop predictive engineering approaches.
 
 ## Education
 
-| Degree | Institution | Year | CGPA |
+| Qualification | Institution | Year | CGPA |
 |---|---|---:|---:|
-| M.Sc. Eng. in Civil Engineering (Structural Engineering) | KUET, Bangladesh | 2026 | 3.75/4.00 |
-| B.Sc. Eng. in Civil Engineering | KUET, Bangladesh | 2023 | 2.75/4.00 |
+| M.Sc. Eng. in Civil Engineering (Structural Engineering) | KUET | 2026 | 3.75/4.00 |
+| B.Sc. Eng. in Civil Engineering | KUET | 2023 | 2.75/4.00 |
+
+## Professional Memberships
+
+- **The Institution of Engineers, Bangladesh (IEB)** — Member, Civil Engineering (M/53803).
+- **KUET Alumni Association** — Member (ID: 201601082).
 
 ## Research Interests
 
 - Structural Connections and Behaviour
 - Seismic Engineering and Structural Fire Performance
-- Finite Element Analysis and Computational Modelling
+- Finite Element Analysis and Computational Mechanics
 - Reinforced Concrete Strengthening and FRP Systems
-- Machine Learning and Explainable AI for Structural Engineering
-- Structural Performance Prediction and Optimisation
+- Machine Learning and Explainable AI
+- Structural Performance Prediction
 
 ## Technical Skills
 
-**Finite Element Analysis & Structural Software**
+**Structural Analysis & Finite Element Software**
 - Abaqus/CAE
 - MIDAS Civil
 - ETABS
@@ -52,7 +59,8 @@ I work with computational modelling and numerical simulation, combining finite e
 - AutoCAD
 - Civil 3D
 - Structural Drawings
-- Bar Bending Schedules and Quantity Estimation
+- Bar Bending Schedules
+- Quantity Estimation
 
 **Programming & Data Science**
 - Python
@@ -60,32 +68,47 @@ I work with computational modelling and numerical simulation, combining finite e
 - Scikit-learn
 - CatBoost
 - Extra Trees
-- Machine Learning and Explainable AI
+- Explainable AI
 
-## Research & Publications
+## Research Publications
 
-My research includes numerical investigation of steel beam-column connections under seismic and fire loading, finite element modelling of structural systems, and machine-learning-based prediction of structural responses.
+### Book Chapter
 
-Selected research outputs:
+1. Kholil, M. I., Rashid, M. H., & Khan, F. (2026). Seismic Response of Beam-to-Column Joints: An Advanced Python-Based Finite Element Study. *Lecture Notes in Civil Engineering*.
+   [DOI](https://doi.org/10.1007/978-981-95-6770-6_56)
 
-- [Moment resistance prediction of steel flush end-plate connections](https://doi.org/10.1016/j.nexres.2026.102094)
-- [Research publication – Journal of Building Pathology and Rehabilitation](https://doi.org/10.1007/s41024-025-00672-y)
+### Journal Articles
+
+2. Kholil, M. I., Rashid, M. H., Ahmed, A., & Islam, M. W. (2026). Finite element-based investigation and explainable machine learning prediction of moment resistance of steel flush end-plate connections. *Next Research*.
+   [DOI](https://doi.org/10.1016/j.nexres.2026.102094)
+
+3. Kholil, M. I., & Ahmed, A. (2026). Finite element modelling of RC beam strengthened with epoxy-bonded steel plate. *Journal of Building Pathology and Rehabilitation*.
+   [DOI](https://doi.org/10.1007/s41024-025-00672-y)
+
+4. Shakib, S., Morshed, A. Z., Kholil, M. I., & Hossain, M. A. (2022). Simulation of reinforced concrete beam retrofitted with steel angles subjected to flexure. *Multidiscipline Modeling in Materials and Structures*.
+   [DOI](https://doi.org/10.1108/MMMS-12-2021-0208)
+
+### Conference Papers
+
+5. Kholil, M. I., Rashid, M. H., & Titu, R. H. (2024). Behaviour of stainless-steel beam-to-column bolted connections: Simplified FE model enhanced by Abaqus Python scripting. *7th International Conference on Advances in Civil Engineering (ICACE)*.
+
+6. Kholil, M. I., Shakib, S., Rakib, M. A., & Morshed, A. Z. (2023). Finite element modeling of RC beams retrofitted with near surface mounted steel bars. *AIP Conference Proceedings*.
+   [DOI](https://doi.org/10.1063/5.0130156)
 
 ## Engineering & Research Experience
 
-- Engineering project experience with the Department of Civil Engineering, KUET.
+- Engineering project experience, Department of Civil Engineering, KUET.
 - Structural modelling and numerical analysis using Abaqus and MIDAS Civil.
-- Structural drawings, quantity estimation, BBS preparation, construction supervision, and quality control.
-- Research involving finite element modelling, machine learning, and structural performance prediction.
+- Structural drawings, BBS preparation and quantity estimation.
+- Construction supervision, billing documentation and quality control.
+- Computational research involving finite element modelling and machine learning.
 
-## Professional Profiles
+## Selected Research Topics
 
-<p>
-  <a href="https://scholar.google.com/citations?user=i3Amv1AAAAAJ">Google Scholar</a> |
-  <a href="https://orcid.org/0000-0002-3349-8496">ORCID</a> |
-  <a href="https://www.researchgate.net/profile/Md-Kholil-5">ResearchGate</a> |
-  <a href="https://github.com/engrKholil">GitHub</a>
-</p>
+- Seismic and fire performance of steel beam-column bolted joints.
+- Moment resistance prediction of steel flush end-plate connections.
+- Debonding and structural response of epoxy-bonded steel-plated RC beams.
+- Numerical modelling of reinforced concrete strengthening systems.
 
 ## Contact
 
@@ -96,5 +119,5 @@ Selected research outputs:
 ---
 
 <p align="center">
-  <i>Structural Engineering | Computational Mechanics | Finite Element Analysis | Machine Learning</i>
+  <i>Structural Engineering · Computational Mechanics · Finite Element Analysis · Machine Learning</i>
 </p>
